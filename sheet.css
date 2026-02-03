@@ -1,0 +1,262 @@
+html, body {
+   background-image:linear-gradient(90deg,#000000,#000000)
+}
+
+img {
+
+   width:180px;
+   height:240px;
+   border-radius: 8px; 
+}
+
+#wall {
+   clip-path: polygon(43% 0, 100% 0%, 100% 100%, 47% 100%);
+   position:absolute;
+   top:50px;
+   left:500px;
+   width:450px;
+   height:600px;
+   background: #ffffff;
+   background: linear-gradient(3deg, rgba(255, 255, 255, 0) 16%, rgba(117, 107, 79, 1) 100%);
+   z-index:1
+}
+
+#shadow1 {
+   clip-path: circle(36.8% at 50% 50%);
+   position:absolute;
+   top:30px;
+   left:480px;
+   width:400px;
+   height:450px;
+   background: #c9fb3f;
+   background: radial-gradient(circle, rgba(201, 251, 63, 0.29) 0%, rgba(21, 25, 54, 0.45) 100%);
+   z-index:1;
+}
+
+#shadow2 {
+   clip-path: circle(36.8% at 50% 50%);
+   position:absolute;
+   top:50px;
+   left:500px;
+   width:200px;
+   height:250px;
+   background: #5bfb3f;
+   background: radial-gradient(circle, rgba(91, 251, 63, 0.29) 0%, rgba(255, 43, 135, 0.45) 100%);
+   z-index:1;
+}
+
+#case {
+   clip-path: polygon(58% 0, 100% 0%, 100% 100%, 48% 100%);
+   position:absolute;
+   top:50px;
+   left:500px;
+   width:450px;
+   height:600px;
+   background: #ffffff;
+   background: linear-gradient(3deg, rgba(255, 255, 255, 0) 16%, rgba(204, 114, 24, 1) 100%);
+   z-index:3
+  
+}
+
+#caseshadow {
+   clip-path: polygon(70% 0, 100% 0%, 100% 100%, 48% 100%);
+   position:absolute;
+   top:50px;
+   left:500px;
+   width:450px;
+   height:600px;
+   background: #ffffff;
+   background: linear-gradient(3deg, rgba(255, 255, 255, 0) 16%, rgba(79, 57, 29, 1) 100%);
+   z-index:2
+  
+}
+
+#shelf1 {
+   clip-path: polygon(47% 17%, 100% 7%, 100% 9%, 47% 19%);
+   position:absolute;
+   top:50px;
+   left:500px;
+   width:450px;
+   height:600px;
+   background: #ffffff;
+   background: linear-gradient(3deg, rgba(255, 255, 255, 0) 16%, rgba(214, 171, 62, 1) 100%);
+   z-index:4
+}
+
+#shelf1bottom {
+   clip-path: polygon(32% 16%, 100% 1%, 100% 18%, 49% 27%);
+   position:absolute;
+   top:100px;
+   left:600px;
+   width:350px;
+   height:400px;
+   background: #422409;
+   background: linear-gradient(90deg, rgba(66, 36, 9, 1) 0%, rgba(166, 133, 50, 1) 100%);
+   z-index:4
+}
+
+#shelf2 {
+   clip-path: polygon(45% 39%, 100% 33%, 100% 36%, 45% 42%);
+   position:absolute;
+   top:50px;
+   left:500px;
+   width:450px;
+   height:600px;
+   background: #ffffff;
+   background: linear-gradient(3deg, rgba(255, 255, 255, 0) 16%, rgba(214, 171, 62, 1) 100%);
+   z-index:4
+}
+
+#shelf2bottom {
+   clip-path: polygon(49% 42%, 100% 36%, 100% 31%, 30% 40%);
+   position:absolute;
+   top:142px;
+   left:600px;
+   width:350px;
+   height:400px;
+   background: #422409;
+   background: linear-gradient(90deg, rgba(66, 36, 9, 1) 0%, rgba(166, 133, 50, 1) 100%);
+   z-index:4
+}
+
+
+#shelf3 {
+   clip-path: polygon(55% 62%, 100% 60%, 100% 67%, 43% 69%);
+   position:absolute;
+   top:50px;
+   left:500px;
+   width:450px;
+   height:600px;
+   background: #ffffff;
+   background: linear-gradient(3deg, rgba(255, 255, 255, 0) 16%, rgba(214, 171, 62, 1) 100%);
+   z-index:4;
+}
+
+#shelf3bottom {
+   clip-path: polygon(27% 40%, 100% 36%, 100% 33%, 27% 36%);
+   position:absolute;
+   top:320px;
+   left:600px;
+   width:350px;
+   height:400px;
+   background: #422409;
+   background: linear-gradient(90deg, rgba(66, 36, 9, 1) 0%, rgba(166, 133, 50, 1) 100%);
+   z-index:4
+}
+
+#cup {
+   clip-path: polygon(45% 12%, 72% 12%, 83% 20%, 84% 81%, 61% 92%, 34% 92%, 26% 81%, 25% 22%);
+   position: absolute;
+   top:350px;
+   left:720px;
+   width:100px;
+   height:100px;
+
+   background: #a88554;
+   background: radial-gradient(circle, rgba(168, 133, 84, 1) 0%, rgba(51, 45, 41, 1) 100%);
+   z-index: 5;
+}
+
+#cup2 {
+   clip-path: polygon(45% 12%, 72% 12%, 83% 20%, 84% 81%, 61% 92%, 34% 92%, 26% 81%, 25% 22%);
+   position: absolute;
+   top:345px;
+   left:790px;
+   width:100px;
+   height:100px;
+
+   background: #a88554;
+   background: radial-gradient(circle, rgba(168, 133, 84, 1) 0%, rgba(51, 45, 41, 1) 100%);
+   z-index: 5;
+}
+
+#booklet {
+   clip-path: polygon(83% 60%, 100% 60%, 100% 100%, 70% 100%);
+   position: absolute;
+   top:230px;
+   left:800px;
+   width:150px;
+   height:200px;
+   
+   background: #A6D6C7;
+   background: linear-gradient(181deg, rgba(166, 214, 199, 0) 0%, rgba(240, 226, 201, 1) 72%);
+   z-index:5;
+}
+
+#pot {
+   clip-path: polygon(20% 50%, 13% 55%, 8% 68%, 11% 83%, 14% 100%, 32% 100%, 38% 83%, 41% 68%, 37% 55%, 31% 50%);
+   position:absolute;
+   top:50px;
+   left:500px;
+   width:450px;
+   height:600px;
+   
+   background: #ffffff;
+   background: linear-gradient(3deg, rgba(255, 255, 255, 0) 16%, rgba(214, 171, 62, 1) 100%);
+
+   z-index:5;
+}
+
+#booklettop{
+   clip-path: polygon(43% 44%, 67% 44%, 58% 73%, 33% 78%);
+   position:absolute;
+
+   top:-38px;
+   left:800px;
+   width:150px;
+   height:200px;
+   
+   background: #A6D6C7;
+   background: linear-gradient(181deg, rgba(166, 214, 199, 0) 0%, rgba(240, 226, 201, 1) 72%);
+   z-index:5;
+   
+
+}
+#opening {
+   clip-path: ellipse(8% 2% at 25.3% 53%);
+   position:absolute;
+   top:50px;
+   left:500px;
+   width:450px;
+   height:600px;
+   
+   background: #ffffff;
+   background: linear-gradient(3deg, rgba(255, 255, 255, 0) 16%, rgba(71, 59, 59, 1) 100%);
+
+   z-index:5;
+}
+  
+
+#background {
+   position:absolute;
+   top:50px;
+   left:500px;
+   width:450px;
+   height:600px;
+   background-color:#333333;
+
+}
+
+#backgroundgrad {
+   position:absolute;
+   top:50px;
+   left:500px;
+   width:450px;
+   height:570px;
+   background: #ffffff;
+   background: linear-gradient(85deg, rgba(255, 255, 255, 0) 16%, rgba(153, 121, 57, 1) 100%);
+}
+
+#overlay {
+   position:absolute;
+   top:50px;
+   left:500px;
+   width:450px;
+   height:600px;
+   background: #c34522;
+background: linear-gradient(0deg, rgba(195, 69, 34, 0.19) 0%, rgba(253, 187, 45, 0.17) 100%);
+   z-index:100;
+}
+
+
+
